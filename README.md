@@ -16,7 +16,7 @@
 - ⚡ Cut **p95 API latency by 45%** with caching + query optimization
 - 🧠 **CodeChef 4★ (1831)** • **Codeforces Specialist (1507, max 1533)** • 1000+ DSA problems • 42+ contests
 - 🌱 Currently exploring: **System Design, AWS & Microservices**
-- 💼 Open to: **SDE / Full-Stack / Backend roles** (Noida-NCR • Hybrid • Remote)
+- 💼 Open to: **SDE / Full-Stack / Backend roles** (Pan India • Hybrid • Remote)
 - 📫 **tahmiszubair03@gmail.com** • **+91-7838809757**
 
 ---
