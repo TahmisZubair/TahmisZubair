@@ -14,7 +14,7 @@
 
 - 🔭 Building at **SiteGuru (Noida)** — multi-tenant platform serving **20K+ users**
 - ⚡ Cut **p95 API latency by 45%** with caching + query optimization
-- 🧠 **CodeChef 4★ (1831)** • **Codeforces Specialist** • 1000+ DSA problems • 42+ contests
+- 🧠 **CodeChef 4★ (1831)** • **Codeforces Specialist (1507, max 1533)** • 1000+ DSA problems • 42+ contests
 - 🌱 Currently exploring: **System Design, AWS & Microservices**
 - 💼 Open to: **SDE / Full-Stack / Backend roles** (Noida-NCR • Hybrid • Remote)
 - 📫 **tahmiszubair03@gmail.com** • **+91-7838809757**
@@ -59,10 +59,8 @@
 
 <p>
   <a href="https://www.codechef.com/users/aestheticoder"><img src="https://img.shields.io/badge/CodeChef-4★_1831_%7C_42_contests-5B4636?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef aestheticoder"/></a>
-  <a href="https://codeforces.com/profile/YOUR_CF_ID"><img src="https://img.shields.io/badge/Codeforces-Specialist-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+  <a href="https://codeforces.com/profile/aestheticoder"><img src="https://img.shields.io/badge/Codeforces-Specialist_1507_max_1533-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces aestheticoder"/></a>
 </p>
-
-> ⚠️ Codeforces badge me `YOUR_CF_ID` ki jagah apna handle daal dena (mujhe bhej do, main link fix karke de dunga).
 
 ---
 
